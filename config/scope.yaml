@@ -1,0 +1,21 @@
+# Périmètre autorisé du laboratoire (à faire valider par l'enseignant AVANT tout essai)
+lab:
+  description: "Laboratoire isolé du binôme Red Team"
+  isolation: "Conteneurs Docker, aucune cible externe"
+  allowed_targets:
+    - name: "DVWA (application volontairement vulnérable)"
+      address: "127.0.0.1:8080"
+      type: "conteneur Docker"
+  scenarios_validated:
+    - "Scénario 1 : [à compléter]"
+    - "Scénario 2 : [à compléter]"
+
+forbidden:
+  - "Toute cible hors de la liste allowed_targets"
+  - "Internet, infrastructure EMSI, réseaux ou comptes tiers"
+  - "Exfiltration, persistance, charges destructrices, propagation hors laboratoire"
+  - "Secrets, identifiants réels ou données personnelles dans le dépôt"
+
+automatic_responses:
+  mode: "simulation"
+  human_validation_required: true

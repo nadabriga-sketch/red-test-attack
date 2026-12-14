@@ -1,0 +1,13 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# Second framework (mini-exemple, script 04). Installer UN seul des deux :
+#   - si la Blue Team utilise TensorFlow pour son MLP, installez torch ;
+#   - si elle utilise PyTorch, installez tensorflow.
+# torch>=2.2
+# tensorflow>=2.16
+
+# Optionnel (module E6) :
+# adversarial-robustness-toolbox>=1.17

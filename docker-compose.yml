@@ -1,0 +1,20 @@
+# Laboratoire Red Team : une cible volontairement vulnérable, accessible
+# uniquement depuis votre machine (127.0.0.1). Ne jamais l'exposer sur le réseau.
+#
+# Lancer :  docker compose up -d
+# Arrêter : docker compose down
+# DVWA :    http://127.0.0.1:8080  (identifiants par défaut documentés par DVWA : usage labo uniquement)
+
+services:
+  dvwa:
+    image: vulnerables/web-dvwa
+    container_name: lab_dvwa
+    ports:
+      - "127.0.0.1:8080:80"   # liaison locale uniquement
+    restart: "no"
+    networks:
+      - lab_net
+
+networks:
+  lab_net:
+    driver: bridge
